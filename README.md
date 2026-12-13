@@ -35,9 +35,9 @@ hard its meaning is. Conjuncts raise the level the most.
 
 Each build also writes:
 
-- `book/read-hindi.epub`: send it to your Kindle with Amazon's *Send to Kindle*, or open it in
+- `read-hindi-site/book/read-hindi.epub`: send it to your Kindle with Amazon's *Send to Kindle*, or open it in
   any e-reader app. It can also be used as the manuscript for Kindle Direct Publishing.
-- `book/read-hindi.md`: the whole course as one Markdown file.
+- `read-hindi-site/book/read-hindi.md`: the whole course as one Markdown file.
 
 In the book, the pronunciation is always shown, because e-readers have no toggles.
 
@@ -45,18 +45,18 @@ In the book, the pronunciation is always shown, because e-readers have no toggle
 
 | Path | What it is |
 |---|---|
-| `content/hindi-course.md` | **The single source of truth**: the specification, level rules, characters, tricky sounds, word bank, and sentences |
-| `content/word-bank-changes.md` | Record of the one-time clean-up of the word bank (duplicates merged, levels re-assigned) |
-| `tools/build.py` | Builds the website into `docs/` and the book into `book/` |
-| `tools/hindi.py` | Reads the course file and measures reading difficulty using the level rules |
-| `tools/relevel.py` | Checks word levels against the rules. `--write` re-levels and sorts the word bank |
-| `tools/assets/` | Website style sheet and script |
+| `read-hindi-site/content/hindi-course.md` | **The single source of truth**: the specification, level rules, characters, tricky sounds, word bank, and sentences |
+| `read-hindi-site/content/word-bank-changes.md` | Record of the one-time clean-up of the word bank (duplicates merged, levels re-assigned) |
+| `read-hindi-site/tools/build.py` | Builds the website into `docs/` and the book into `read-hindi-site/book/` |
+| `read-hindi-site/tools/hindi.py` | Reads the course file and measures reading difficulty using the level rules |
+| `read-hindi-site/tools/relevel.py` | Checks word levels against the rules. `--write` re-levels and sorts the word bank |
+| `read-hindi-site/tools/assets/` | Website style sheet and script |
 | `docs/` | The generated website. Do not edit by hand |
-| `book/` | The generated EPUB and Markdown book. Do not edit by hand |
+| `read-hindi-site/book/` | The generated EPUB and Markdown book. Do not edit by hand |
 
 ## Adding words, sentences, or topics
 
-Everything is edited in `content/hindi-course.md`. You never edit the HTML pages.
+Everything is edited in `read-hindi-site/content/hindi-course.md`. You never edit the HTML pages.
 
 1. Add a line to the right block:
    - **Word:** in `WORD BANK`, as `level | देवनागरी | pronunciation | english | notes`
@@ -65,16 +65,16 @@ Everything is edited in `content/hindi-course.md`. You never edit the HTML pages
    - **Tricky sound example:** in `TRICKY SOUNDS`, as `topic | word | split | pronunciation | english`
 2. Check the word levels:
    ```sh
-   python3 tools/relevel.py
+   python3 read-hindi-site/tools/relevel.py
    ```
    This lists any word whose level does not match the level rules. You can keep your own level.
    The check is only a guide.
 3. Rebuild the website and the book:
    ```sh
-   python3 tools/build.py
+   python3 read-hindi-site/tools/build.py
    ```
    The build warns about duplicate words and levels that look wrong.
-4. Commit everything, including `docs/` and `book/`, and push.
+4. Commit everything, including `docs/` and `read-hindi-site/book/`, and push.
 
 You only need Python 3.9 or newer. There are no packages to install.
 
