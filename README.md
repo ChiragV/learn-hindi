@@ -7,6 +7,8 @@ every Hindi word and sentence comes with simple English pronunciation and its me
 The course is a static website (hosted on GitHub Pages) and a Kindle-ready e-book. Both are
 generated from the same source file, so they always contain the same lessons.
 
+**Live site:** https://chiragv.github.io/learn-hindi/
+
 ## What you will learn
 
 | # | Chapter | What it covers |
@@ -81,13 +83,28 @@ You only need Python 3.9 or newer. There are no packages to install.
 Pronunciation uses simple learner spelling, not academic transliteration: `aa` for आ/ा,
 `ee` for ई/ी, `oo` for ऊ/ू, `n` for nasal sounds, and no final "a" where Hindi drops it.
 
+## How the site is built (Python)
+
+Python is only the build tool. It never runs on the website.
+
+1. `read-hindi-site/tools/hindi.py` reads the course file and scores how hard each Hindi
+   word is to read.
+2. `read-hindi-site/tools/build.py` generates the website in `docs/` and the book in
+   `read-hindi-site/book/` from that one source file.
+3. `read-hindi-site/tools/relevel.py` checks that word levels follow the level rules.
+
+GitHub Pages serves only the finished files in `docs/` as static HTML, CSS, and JavaScript.
+To rebuild after changing lessons, run `python3 read-hindi-site/tools/build.py` on your own
+machine, then commit and push. Only the Python standard library is used, so there is nothing
+to install beyond Python 3.9 or newer.
+
 ## Publishing on GitHub Pages
 
 1. Push this repository to GitHub. A public repository is needed for Pages on a free account.
 2. On GitHub, open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, then branch `main` and
    folder `/docs`, and click **Save**.
-4. After a minute the site is live at `https://<your-username>.github.io/<repository-name>/`.
+4. After a minute the site is live at https://chiragv.github.io/learn-hindi/.
 
 Each time you push a new build, the site updates on its own.
 
