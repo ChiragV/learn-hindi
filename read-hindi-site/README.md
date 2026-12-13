@@ -51,7 +51,7 @@ In the book, the pronunciation is always shown, because e-readers have no toggle
 | `tools/hindi.py` | Reads the course file and measures reading difficulty using the level rules |
 | `tools/relevel.py` | Checks word levels against the rules. `--write` re-levels and sorts the word bank |
 | `tools/assets/` | Website style sheet and script |
-| `docs/` | The generated website. Do not edit by hand |
+| `../docs/` | The generated website, at the repo root so GitHub Pages can publish it. Do not edit by hand |
 | `book/` | The generated EPUB and Markdown book. Do not edit by hand |
 
 ## Adding words, sentences, or topics
@@ -93,10 +93,10 @@ Each time you push a new build, the site updates on its own.
 
 ## Preview locally
 
-Open `docs/index.html` in a browser, or run a small local server:
+Open `../docs/index.html` in a browser, or run a small local server:
 
 ```sh
-python3 -m http.server --directory docs 8000
+python3 -m http.server --directory ../docs 8000
 ```
 
 Then visit http://localhost:8000.

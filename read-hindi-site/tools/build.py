@@ -17,7 +17,7 @@ from pathlib import Path
 
 from hindi import ROOT, clusters, dedupe_key, read_blocks, reading_focus, suggest_level, VIRAMA, TRANSFORMED, DENSE
 
-DOCS = ROOT / "docs"
+DOCS = ROOT.parent / "docs"  # repo-root /docs: the folder GitHub Pages publishes
 BOOK = ROOT / "book"
 ASSETS = Path(__file__).resolve().parent / "assets"
 TITLE = "Read Hindi"
