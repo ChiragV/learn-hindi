@@ -1,0 +1,97 @@
+[
+ {
+  "num": 1,
+  "title": "The Devanagari alphabet",
+  "file": "lessons/01-alphabet.html"
+ },
+ {
+  "num": 2,
+  "title": "Barakhadi: consonants with vowel signs",
+  "file": "lessons/02-barakhadi.html"
+ },
+ {
+  "num": 3,
+  "title": "Tricky spellings and sounds",
+  "file": "lessons/03-tricky-sounds.html"
+ },
+ {
+  "num": 4,
+  "title": "Words, level 1",
+  "file": "lessons/04-words-level-1.html"
+ },
+ {
+  "num": 5,
+  "title": "Words, level 2",
+  "file": "lessons/05-words-level-2.html"
+ },
+ {
+  "num": 6,
+  "title": "Words, level 3",
+  "file": "lessons/06-words-level-3.html"
+ },
+ {
+  "num": 7,
+  "title": "Words, level 4",
+  "file": "lessons/07-words-level-4.html"
+ },
+ {
+  "num": 8,
+  "title": "Reading conjunct letters",
+  "file": "lessons/08-conjuncts.html"
+ },
+ {
+  "num": 9,
+  "title": "Words, level 5",
+  "file": "lessons/09-words-level-5.html"
+ },
+ {
+  "num": 10,
+  "title": "Words, level 6",
+  "file": "lessons/10-words-level-6.html"
+ },
+ {
+  "num": 11,
+  "title": "Words, level 7",
+  "file": "lessons/11-words-level-7.html"
+ },
+ {
+  "num": 12,
+  "title": "Words, level 8",
+  "file": "lessons/12-words-level-8.html"
+ },
+ {
+  "num": 13,
+  "title": "Words, level 9",
+  "file": "lessons/13-words-level-9.html"
+ },
+ {
+  "num": 14,
+  "title": "Words, level 10",
+  "file": "lessons/14-words-level-10.html"
+ },
+ {
+  "num": 15,
+  "title": "Sentences: This and that",
+  "file": "lessons/15-sentences-1-this-and-that.html"
+ },
+ {
+  "num": 16,
+  "title": "Sentences: Describing things",
+  "file": "lessons/16-sentences-2-describing-things.html"
+ },
+ {
+  "num": 17,
+  "title": "Sentences: Daily actions",
+  "file": "lessons/17-sentences-3-daily-actions.html"
+ },
+ {
+  "num": 18,
+  "title": "Sentences: Questions and polite talk",
+  "file": "lessons/18-sentences-4-questions-and-polite-talk.html"
+ },
+ {
+  "num": 19,
+  "title": "Sentences: Longer sentences",
+  "file": "lessons/19-sentences-5-longer-sentences.html"
+ }
+]
